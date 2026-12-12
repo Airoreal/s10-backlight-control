@@ -39,33 +39,10 @@ Readings from the sensor are never read or stored. The app only needs the *Body 
 2. Allow installs from unknown sources. Play Protect may show a warning, because the app is not from the Play Store.
 3. The first time you turn on a sensor LED, grant the *Body sensors* permission.
 
-## Build from source
-
-The project uses plain Android tools, with no Gradle. On Ubuntu or Debian:
-
-```bash
-sudo apt install default-jdk aapt apksigner zipalign dalvik-exchange android-sdk-platform-23
-./build.sh
-```
-
-The signed APK appears in `build/S10-Backlight-Control.apk`. The script creates a throwaway `release.keystore` on the first run. Do not commit it, and sign your own releases with your own key.
-
-Source layout:
-
-| Path | Contents |
-| --- | --- |
-| `src/pl/s10backlight/control/MainActivity.java` | cards, LED control, permission |
-| `src/pl/s10backlight/control/Blinker.java` | steady, blink and SOS patterns |
-| `src/pl/s10backlight/control/SettingsActivity.java` | dark mode and About |
-| `res/` | layouts, styles and icons |
 
 ## Safety
 
 Fast blinking light can trigger seizures in people with photosensitive epilepsy. Do not point the flashlight at eyes, and keep the blink speed slow around other people.
-
-## License
-
-No license has been chosen yet. Add one (for example MIT) before publishing if you want others to reuse the code.
 
 ## Credits
 
